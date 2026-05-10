@@ -22,7 +22,6 @@
   },
   "dependencies": {
     "@google/genai": "^1.40.0",
-    "@huggingface/inference": "^4.13.11",
     "@langchain/core": "^1.1.41",
     "@langchain/openai": "^1.4.4",
     "@nestjs/common": "^11.0.1",
