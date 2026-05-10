@@ -1,4 +1,4 @@
-# High-Level Design (HLD) - WebServices Repository
+# High-Level Design (HLD) - AI-Webservices Repository
 
 **Document Version:** 1.0  
 **Last Updated:** April 2026  
@@ -9,20 +9,16 @@
 
 ## 1. Executive Summary
 
-The **WebServices** repository is a comprehensive, scalable backend application built with **NestJS v11.0.1** that serves as a multi-domain content and resource management platform with advanced AI capabilities. The system integrates multiple LLMs (Large Language Models) for intelligent features including RAG (Retrieval Augmented Generation), financial tracking, and content management.
+The **AI-Webservices** repository is a dedicated NestJS service for the AI and agent capabilities extracted from the main `webservices` backend. It hosts the RAG, model-routing, agent-session, and AI-assisted finance flows while reusing the same MongoDB deployment through the shared `MONGODB_URI` environment variable.
 
 **Primary Purpose:**  
 Provide RESTful APIs for:
 
-- User authentication and management
-- Content and resource organization
-- Learning technology catalogs
-- Blog and article management
 - AI-powered Q&A with context awareness
-- Financial tracking and expense management
-- Search and discovery capabilities
-- Interview question banking
-- Project and learning roadmap management
+- Streaming AI responses
+- Agent conversation and session management
+- AI-assisted expense capture
+- Shared access to blog and finance collections in MongoDB
 
 ---
 
