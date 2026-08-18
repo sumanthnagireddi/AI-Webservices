@@ -13,7 +13,7 @@ async function bootstrap() {
   );
   app.enableCors();
 
-  const port = Number(process.env.PORT ?? 3000);
+  const port = Number(process.env.PORT ?? 3001);
   await app.listen(port);
   Logger.log(`Application is running on port ${port}`, 'Bootstrap');
 }

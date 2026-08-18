@@ -5,6 +5,8 @@ import { MongooseModule } from '@nestjs/mongoose';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { AgentPlatformModule } from './modules/agent/agent.module';
 import { AiModule } from './modules/ai/ai.module';
+import { RemoteAgentModule } from './modules/remote-agent/remote-agent.module';
+import { GoldPredictionModule } from './modules/gold-prediction/gold-prediction.module';
 
 @Module({
   imports: [
@@ -21,6 +23,8 @@ import { AiModule } from './modules/ai/ai.module';
     }),
     AiModule,
     AgentPlatformModule,
+    RemoteAgentModule,
+    GoldPredictionModule,
   ],
   controllers: [AppController],
   providers: [AppService],
